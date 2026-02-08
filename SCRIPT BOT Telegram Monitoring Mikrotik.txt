@@ -1,0 +1,11 @@
+bot : BOT Monitoring Mikrotik - Netwatch
+username : MonitoringXnetwatch_BOT
+
+Use this token to access the HTTP API:
+8240066479:AAEn1qnED4Ots2OW3cLMMiCKFDl3aiTUOPM
+
+https://api.telegram.org/bot8240066479:AAEn1qnED4Ots2OW3cLMMiCKFDl3aiTUOPM/getupdates
+
+chat username id : 1131753029
+
+/tool fetch url="https://api.telegram.org/bot8240066479:AAEn1qnED4Ots2OW3cLMMiCKFDl3aiTUOPM/sendMessage?chat_id=1131753029&text='Koneksi Host di Mikrotik 1 UP, Good Job'" keep-result=no
